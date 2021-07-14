@@ -2,7 +2,7 @@
 |--|--------------|-------|--------|--------
 |1| Pytorch-CTC Conformer Baseline Greedy Decoding |  27.5 | |  
 |1a|  &nbsp; + 6gram sentence-piece LM | 25.7 | | 
-|1b|  &nbsp; &nbsp;  + Blank and repeat penalty 7.0 | 24.9 | 18.6 |
+|1b|  &nbsp; &nbsp;  + Blank and repeat penalty 7.0 | 24.9 | 18.6 | 38.1
 |1c|  &nbsp; &nbsp; &nbsp; + training vocabulary | 24.0 | 17.6 | 
 |1d|  &nbsp; &nbsp; &nbsp; &nbsp; + oov recovery | 23.8 | 17.5 |
 
