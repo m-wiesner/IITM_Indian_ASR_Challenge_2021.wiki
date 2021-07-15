@@ -11,3 +11,5 @@
 |2d| &nbsp; &nbsp; &nbsp; &nbsp; + oov recovery | **21.4** | | 
 
 (1) /expscratch/mwiesner/IITM_{english,hindi,tamil}/exp/conformer_specaug_16x4x256_dec1-gpus_8-lr_0.002-lrs_onecycle_bs_128-e_60-wd_0.0-vocab_1000-fs_1-sub_1-opt-adam/score_ctclat/dev_{English,Hindi,Tamil}_jhu_ho_spk
+
+(2) /expscratch/mwiesner/IITM_english/exp/conformer_specaug_16x4x256_dec1-gpus_8-lr_0.002-lrs_onecycle_bs_128-e_60-wd_0.0-vocab_3000-fs_1-sub_1-opt-adam
