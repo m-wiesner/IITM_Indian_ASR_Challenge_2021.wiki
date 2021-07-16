@@ -1,5 +1,6 @@
 |ID|  Description | En (WER) | Hin (WER) | Tam (WER) 
 |--|--------------|-------|--------|--------
+|0| HMM-GMM (train_${language}_final only) | 42.7 | | 
 |1| CNN-TDNN-F (need to fix LM) |  - | 14.1 | 3.9 
 |2| CNN-TDNN-F (fixed LM) |  - | 14.1 | 22.0 
 
