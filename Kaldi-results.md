@@ -11,6 +11,6 @@
 (0) /expscratch/mwiesner/IITM_english_hybrid/exp/tri3_English/decode_dev_English_jhu_ho_spk \
 (2) /exp/aarora/kaldi4/egs/hte_asr/tamil_s5/archive/run_1/exp/chain_1a/cnn_tdnn_1a/decode_dev_Tamil_jhu_ho_spk \
 (2) /exp/aarora/kaldi4/egs/hte_asr/hindi_s5/archive/run_1/exp/chain_1a/cnn_tdnn_1a/decode_dev_Hindi_jhu_ho_spk \
-(3) /exp/aarora/kaldi4/egs/hte_asr/s5/archive/fixed_splits/exp/chain_1a/cnn_tdnn_1a/decode_dev_English_jhu_ho_spk \
-(3) /exp/aarora/kaldi4/egs/hte_asr/hindi_s5/archive/fixed_splits/exp/chain_1a/cnn_tdnn_1a/decode_dev_Hindi_jhu_ho_spk \
-(3) /exp/aarora/kaldi4/egs/hte_asr/tamil_s5/archive/fixed_splits/exp/chain_1a/cnn_tdnn_1a/decode_dev_Tamil_jhu_ho_spk \
+(3) /exp/aarora/kaldi4/egs/hte_asr/s5/exp/chain_1a/cnn_tdnn_1a/decode_dev_English_jhu_ho_spk \
+(3) /exp/aarora/kaldi4/egs/hte_asr/hindi_s5/exp/chain_1a/cnn_tdnn_1a/decode_dev_Hindi_jhu_ho_spk \
+(3) /exp/aarora/kaldi4/egs/hte_asr/tamil_s5/exp/chain_1a/cnn_tdnn_1a/decode_dev_Tamil_jhu_ho_spk \
