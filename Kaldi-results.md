@@ -5,6 +5,7 @@
 |2| CNN-TDNN-F (fixed LM) |  - | 14.1 | 22.0 
 |3| CNN-TDNN-F (with fixed splits)  |  16.2 | 13.1 | 21.0
 |3| (decoding challenge devset) |  7.1 | 6.1 | 7.5
+|3| + 5 gram (decoding challenge devset) |  6.6 | 5.7 | 7.6
 |3| + rnnlm |  15.1 | 11.9 | 21.2
 |3| (decoding challenge devset) | 7.9| 6.4 | 7.8
 
