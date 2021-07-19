@@ -5,7 +5,7 @@
 |2| CNN-TDNN-F (fixed LM) |  - | 14.1 | 22.0 
 |3| CNN-TDNN-F (with fixed splits)  |  16.2 | 13.1 | 21.0
 |3| (decoding challenge devset) |  7.1 | 6.1 | 7.5
-|3| + rnnlm |  15.1 |  |
+|3| + rnnlm |  15.1 | 11.9 | 21.2
 |3| + rnnlm backward |14.9   |  |  
 
 (0) /expscratch/mwiesner/IITM_english_hybrid/exp/tri3_English/decode_dev_English_jhu_ho_spk \
