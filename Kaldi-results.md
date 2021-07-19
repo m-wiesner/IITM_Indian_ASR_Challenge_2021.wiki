@@ -6,7 +6,7 @@
 |3| CNN-TDNN-F (with fixed splits)  |  16.2 | 13.1 | 21.0
 |3| (decoding challenge devset) |  7.1 | 6.1 | 7.5
 |3| + rnnlm |  15.1 | 11.9 | 21.2
-|3| + rnnlm backward |14.9   |  |  
+|3| (decoding challenge devset) | 7.9| 6.4 | 7.8
 
 (0) /expscratch/mwiesner/IITM_english_hybrid/exp/tri3_English/decode_dev_English_jhu_ho_spk \
 (2) /exp/aarora/kaldi4/egs/hte_asr/tamil_s5/archive/run_1/exp/chain_1a/cnn_tdnn_1a/decode_dev_Tamil_jhu_ho_spk \
