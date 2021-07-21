@@ -10,8 +10,9 @@
 |3| 5 gram |  6.6 | 5.7 | 7.6
 |3| eval 5-gram (best) |  6.4 (4.8) | 5.9 (3.5)| 6.1 (5.2)
 |3| 5 gram (LM with all training "long" utterances) | 5.0 | 3.2 | 5.6
-|3| eval 5-gram |  4.85(4.75) | 3.32(3.47)| 5.20(5.22)
+|3| eval 5 gram |  4.85(4.75) | 3.32(3.47)| 5.20(5.22)
 |3| rnnlm (LM with all training "long" utterances) | 4.8 |  3.0 | 
+|3| eval rnnlm |   | | 
 |3| 5 gram (LM with prompt disjoint "long" utterances) |  6.9 | 5.4 | 7.8
 |3| rnnlm | 7.9| 6.4 | 7.8
 
