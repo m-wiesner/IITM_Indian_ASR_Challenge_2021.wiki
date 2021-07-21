@@ -6,7 +6,7 @@
 |3| CNN-TDNN-F (with fixed splits)  |  16.2 | 13.1 | 21.0
 |3| + 5 gram (LM with only "long" utterances) |  16.4 | 13.6 | 22.1
 |3| + rnnlm |  15.1 | 11.9 | 21.2
-|3| (decoding challenge devset) |  7.1 | 6.1 | 7.5
+|3| (decoding challenge devset) 3 gram |  7.1 | 6.1 | 7.5
 |3| 5 gram |  6.6 | 5.7 | 7.6
 |3| eval 5-gram (best) |  6.4 (4.8) | 5.9 (3.5)| 6.1 (5.2)
 |3| 5 gram (LM with all training "long" utterances) | 5.0 | 3.2 | 5.6
