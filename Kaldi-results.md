@@ -7,9 +7,10 @@
 |3| + 5 gram (LM with only "long" utterances) |  16.4 | 13.6 | 22.1
 |3| + rnnlm |  15.1 | 11.9 | 21.2
 |3| (decoding challenge devset) |  7.1 | 6.1 | 7.5
-|3| + 5 gram |  6.6 | 5.7 | 7.6
-|3| + 5 gram (LM with only "long" utterances) |  6.9 | 5.4 | 7.8
-|3| + 5 gram (LM with all training "long" utterances) | 5.1 | 3.2 | 5.6
+|3| 5 gram |  6.6 | 5.7 | 7.6
+|3| (eval) 5 gram |  6.4 | 5.9 | 6.1
+|3| 5 gram (LM with only "long" utterances) |  6.9 | 5.4 | 7.8
+|3| 5 gram (LM with all training "long" utterances) | 5.1 | 3.2 | 5.6
 |3| rnnlm | 7.9| 6.4 | 7.8
 
 (0) /expscratch/mwiesner/IITM_english_hybrid/exp/tri3_English/decode_dev_English_jhu_ho_spk \
